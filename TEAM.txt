@@ -1,0 +1,182 @@
+======================================================
+PROYECTO: MVPersonalizados - E-Commerce
+EQUIPO DE DESARROLLO
+======================================================
+
+INTEGRANTES DEL EQUIPO:
+=======================
+
+1. Nombre: [Completa con tu nombre]
+   Número de Cuenta: [Tu número de cuenta]
+   Rol: Líder del Proyecto / Desarrollador Backend
+
+2. Nombre: [Completa con tu nombre]
+   Número de Cuenta: [Tu número de cuenta]
+   Rol: Desarrollador Frontend
+
+3. Nombre: [Completa con tu nombre]
+   Número de Cuenta: [Tu número de cuenta]
+   Rol: Diseñador / Desarrollador Base de Datos
+
+4. Nombre: [Completa con tu nombre]
+   Número de Cuenta: [Tu número de cuenta]
+   Rol: Testing / Documentación
+
+
+DESCRIPCIÓN DEL PROYECTO:
+=========================
+
+Proyecto educativo de e-commerce para venta de regalos personalizados,
+implementando un framework MVC en PHP orientado a objetos.
+
+TECNOLOGÍAS UTILIZADAS:
+- PHP 7.4+
+- MySQL/MariaDB
+- HTML5, CSS3
+- JavaScript (ES6)
+- Composer (Autoloader PSR-4)
+
+
+FUNCIONALIDADES PRINCIPALES:
+=============================
+
+1. Autenticación de Usuarios
+   - Registro de nuevas cuentas
+   - Login seguro con contraseñas hasheadas
+   - Logout
+
+2. Catálogo de Productos
+   - Visualización de productos disponibles
+   - Búsqueda y filtrado
+
+3. Carrito de Compras
+   - Agregar/eliminar productos
+   - Actualización de cantidades
+   - Persistencia en sesión
+
+4. Proceso de Compra
+   - Formulario de envío
+   - Simulación de pasarela de pago PayPal
+   - Generación de órdenes
+
+5. Histórico de Compras
+   - Consulta de transacciones por usuario
+   - Detalles de cada compra
+   - Descargar recibos
+
+
+ESTRUCTURA MVC IMPLEMENTADA:
+=============================
+
+CONTROLLERS (Controladores):
+- HomeController: Página de inicio
+- PublicController: Base para controladores públicos
+- PrivateController: Base para controladores privados
+- Products/Products: Visualización de catálogo
+- Sec/Login, Register, Logout: Autenticación
+- Checkout/Cart, Checkout, History, Success: Compras
+
+MODELS/DAOs (Acceso a Datos):
+- Dao/Dao: Conexión a BD
+- Dao/Security/Security: Operaciones de usuarios
+- Dao/Products/Products: Operaciones de productos
+- Dao/Cart/Cart: Operaciones de transacciones
+
+VIEWS (Vistas):
+- layout.view.tpl: Layout principal
+- home.view.tpl: Página de inicio
+- products/products.view.tpl: Catálogo
+- sec/login.view.tpl, register.view.tpl: Autenticación
+- checkout/cart.view.tpl, checkout.view.tpl: Compra
+
+
+CRITERIOS DE EVALUACIÓN:
+=========================
+
+[20 pts] Uso de MVC
+✓ Separación de controladores, modelos y vistas
+✓ Uso de interfaces y herencia
+✓ Ruteador dinámico
+✓ Inyección de dependencias
+
+[20 pts] Esquema de Seguridad
+✓ Hash SHA-256 para contraseñas
+✓ Validación de entrada
+✓ Protección de sesiones
+✓ Control de acceso (público/privado)
+
+[20 pts] Catálogo y Carrito de Compra
+✓ Base de datos con productos
+✓ Carrito con gestión dinámica
+✓ Cálculo de totales
+✓ Interfaz amigable
+
+[20 pts] Pasarela de Pagos
+✓ Simulación de PayPal
+✓ Procesamiento de órdenes
+✓ Generación de IDs únicos
+✓ Almacenamiento de transacciones
+
+[10 pts] Histórico de Transacciones
+✓ Listado de compras por usuario
+✓ Detalles de cada transacción
+✓ Filtrado por estado
+
+[10 pts] Presentación en Vivo
+✓ Demostración de funcionalidades
+✓ Navegación del sitio
+✓ Pruebas de compra completa
+
+
+INSTRUCCIONES DE INSTALACIÓN:
+==============================
+
+1. Clonar repositorio
+2. Ejecutar: composer install
+3. Crear BD: mysql -u root -p < docs/scripts/00_database.sql
+4. Configurar: parameters.env
+5. Iniciar servidor: php -S localhost:8000
+6. Acceder: http://localhost:8000
+
+
+USUARIO DE PRUEBA:
+===================
+
+Email: test@example.com
+Contraseña: Test1234
+
+
+REPOSITORIO GITHUB:
+====================
+
+URL: https://github.com/[usuario]/mvPersonalizados
+Visibilidad: Público
+Rama principal: main
+
+
+NOTAS IMPORTANTES:
+===================
+
+- El proyecto incluye 12 productos de prueba
+- Sistema de carrito basado en sesiones PHP
+- PayPal está simulado (no requiere credenciales reales)
+- Base de datos normalizada (3NF)
+- Código comentado y documentado
+- Responsive design mobile-first
+- Soporta MySQL y MariaDB
+
+
+FECHA DE FINALIZACIÓN:
+======================
+
+[Completa la fecha de entrega]
+
+
+CONTACTO:
+==========
+
+[Correo del equipo/contacto principal]
+
+======================================================
+Documento generado automáticamente - Proyecto MVPersonalizados
+======================================================
